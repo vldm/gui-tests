@@ -1,0 +1,2 @@
+Every code can be run using `cargo run`, except for leptos, which should be run using `trunk serve` (after installing trunk using `cargo install trunk`).
+For wasm targets `rustup target add wasm32-unknown-unknown` is required, and for leptos you also need to install `wasm-bindgen-cli` using `cargo install wasm-bindgen-cli`.

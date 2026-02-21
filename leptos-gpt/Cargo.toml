@@ -1,0 +1,15 @@
+[package]
+name = "leptos-test"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+leptos = { version = "0.6", features = ["csr"] }
+console_log = "1"
+log = "0.4"
+
+wasm-bindgen-futures = "0.4.60"
+
+[profile.release]
+lto = true
+codegen-units = 1

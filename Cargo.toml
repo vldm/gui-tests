@@ -1,0 +1,9 @@
+[workspace]
+members = [
+    "dioxus-gemini",
+    "egui-gemini",
+    "egui-gpt",
+    "leptos-gemini",
+    "leptos-gpt",
+]
+resolver = "3"
